@@ -7741,6 +7741,15 @@
     "Wearable": null
   },
   {
+    "ItemId": -192352627,
+    "ShortName": "door.double.hinged.metal.founders",
+    "DisplayName": "Founders Sheet Metal Double Door",
+    "DisplayDescription": "A double door for those who were there at the beginning.",
+    "Category": "Construction",
+    "IsWearable": false,
+    "Wearable": null
+  },
+  {
     "ItemId": -187304968,
     "ShortName": "batteringram",
     "DisplayName": "Battering Ram",
@@ -8342,6 +8351,15 @@
     "DisplayName": "Crystal Assault Rifle Emerald",
     "DisplayDescription": "Machined from the toughest gemstones, this Assault Rifle skin will show each and every shot you take.",
     "Category": "Weapon",
+    "IsWearable": false,
+    "Wearable": null
+  },
+  {
+    "ItemId": -73737680,
+    "ShortName": "tattoochair",
+    "DisplayName": "Tattoo Chair",
+    "DisplayDescription": "A reclining chair for tattooing whoever sits in it.",
+    "Category": "Items",
     "IsWearable": false,
     "Wearable": null
   },
@@ -11549,6 +11567,15 @@
     "Wearable": null
   },
   {
+    "ItemId": 814903778,
+    "ShortName": "door.hinged.metal.founders",
+    "DisplayName": "Founders Sheet Metal Door",
+    "DisplayDescription": "A door for those who were there at the beginning.",
+    "Category": "Construction",
+    "IsWearable": false,
+    "Wearable": null
+  },
+  {
     "ItemId": 818733919,
     "ShortName": "door.hinged.industrial.a",
     "DisplayName": "Industrial Door",
@@ -11906,6 +11933,15 @@
     "DisplayName": "RF Receiver",
     "DisplayDescription": "An RF Receiver",
     "Category": "Electrical",
+    "IsWearable": false,
+    "Wearable": null
+  },
+  {
+    "ItemId": 890463581,
+    "ShortName": "lock.code.cobalt",
+    "DisplayName": "Cobalt Codelock",
+    "DisplayDescription": "An old scrapped codelock, used to belong to the company Cobalt. Locked and unlocked with four-digit code.",
+    "Category": "Construction",
     "IsWearable": false,
     "Wearable": null
   },
@@ -14430,6 +14466,49 @@
     "Category": "Tool",
     "IsWearable": false,
     "Wearable": null
+  },
+  {
+    "ItemId": 1561043322,
+    "ShortName": "vest.metal.cobalt",
+    "DisplayName": "Cobalt Metal Chest Plate",
+    "DisplayDescription": "An old metal chest plate manufactured by Cobalt. Worn and reconfigured, it provides excellent protection.",
+    "Category": "Attire",
+    "IsWearable": true,
+    "Wearable": {
+      "OccupationOver": 120,
+      "OccupationUnder": 0,
+      "IsBackpack": false,
+      "ProtectionProperties": {
+        "Generic": 0.0,
+        "Hunger": 0.0,
+        "Thirst": 0.0,
+        "Cold": 0.0,
+        "Drowned": 0.0,
+        "Heat": 0.0,
+        "Bleeding": 0.0,
+        "Poison": 0.0,
+        "Suicide": 0.0,
+        "Bullet": 0.25,
+        "Slash": 0.2,
+        "Blunt": 0.2,
+        "Fall": 0.0,
+        "Radiation": 0.0,
+        "Bite": 0.2,
+        "Stab": 0.2,
+        "Explosion": 0.0,
+        "RadiationExposure": 0.0,
+        "ColdExposure": -0.5,
+        "Decay": 0.0,
+        "ElectricShock": 0.0,
+        "Arrow": 0.25,
+        "AntiVehicle": 1.0,
+        "Collision": 1.0,
+        "Fun_Water": 0.0,
+        "BeeSting": 0.0,
+        "Paintball": 0.0,
+        "Cannon": 1.0
+      }
+    }
   },
   {
     "ItemId": 1562867678,
