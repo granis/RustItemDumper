@@ -1702,6 +1702,15 @@
     "Wearable": null
   },
   {
+    "ItemId": -1732699683,
+    "ShortName": "rock.sculptable.ice",
+    "DisplayName": "Sculptable Ice Rock",
+    "DisplayDescription": "An ice rock you can carve into whatever you like.",
+    "Category": "Tool",
+    "IsWearable": false,
+    "Wearable": null
+  },
+  {
     "ItemId": -1732475823,
     "ShortName": "frankensteins.monster.02.head",
     "DisplayName": "Medium Frankenstein Head",
@@ -7299,6 +7308,15 @@
     "Wearable": null
   },
   {
+    "ItemId": -319568761,
+    "ShortName": "box.hazmat.large",
+    "DisplayName": "Hazmat Large Wood Box",
+    "DisplayDescription": "A padded airtight barrier for storing your valuable items. Stores up to 48 items.",
+    "Category": "Items",
+    "IsWearable": false,
+    "Wearable": null
+  },
+  {
     "ItemId": -319133397,
     "ShortName": "muttonmeat.cooked",
     "DisplayName": "Cooked Mutton",
@@ -10351,6 +10369,15 @@
     "Wearable": null
   },
   {
+    "ItemId": 474510804,
+    "ShortName": "hazmat.pickaxe",
+    "DisplayName": "Hazmat Pickaxe",
+    "DisplayDescription": "A pickaxe made from a recycled hazmat suit, useful for gathering ore from rocks.",
+    "Category": "Tool",
+    "IsWearable": false,
+    "Wearable": null
+  },
+  {
     "ItemId": 476066818,
     "ShortName": "cassette",
     "DisplayName": "Cassette - Long",
@@ -10451,7 +10478,7 @@
     "ItemId": 504109620,
     "ShortName": "sculpture.ice",
     "DisplayName": "Ice Sculpture",
-    "DisplayDescription": "A block of ice you can sculpt and light up with electric power.",
+    "DisplayDescription": "A block of ice you can sculpt.",
     "Category": "Fun",
     "IsWearable": false,
     "Wearable": null
@@ -10498,6 +10525,15 @@
         "Cannon": 1.0
       }
     }
+  },
+  {
+    "ItemId": 518921775,
+    "ShortName": "hazmat.door.hinged.metal",
+    "DisplayName": "Hazmat Sheet Metal Door",
+    "DisplayDescription": "A hazmat medium strength door, vulnerable to explosives. A padded airtight barrier to keep radioactive grubs from getting in.",
+    "Category": "Construction",
+    "IsWearable": false,
+    "Wearable": null
   },
   {
     "ItemId": 524678627,
@@ -11240,6 +11276,15 @@
     "Wearable": null
   },
   {
+    "ItemId": 740465448,
+    "ShortName": "rock.sculptable",
+    "DisplayName": "Sculptable Rock",
+    "DisplayDescription": "A rock you can carve into whatever you like.",
+    "Category": "Tool",
+    "IsWearable": false,
+    "Wearable": null
+  },
+  {
     "ItemId": 742745918,
     "ShortName": "industrial.splitter",
     "DisplayName": "Industrial Splitter",
@@ -11935,6 +11980,49 @@
     "Category": "Electrical",
     "IsWearable": false,
     "Wearable": null
+  },
+  {
+    "ItemId": 890418251,
+    "ShortName": "hat.nutcracker",
+    "DisplayName": "Nutcracker Face Mask",
+    "DisplayDescription": "A Nutcracker-themed Metal Face Mask. Its mouth moves when you talk through the mic.",
+    "Category": "Attire",
+    "IsWearable": true,
+    "Wearable": {
+      "OccupationOver": 7,
+      "OccupationUnder": 7,
+      "IsBackpack": false,
+      "ProtectionProperties": {
+        "Generic": 0.0,
+        "Hunger": 0.0,
+        "Thirst": 0.0,
+        "Cold": 0.0,
+        "Drowned": 0.0,
+        "Heat": 0.0,
+        "Bleeding": 0.0,
+        "Poison": 0.0,
+        "Suicide": 0.0,
+        "Bullet": 0.5,
+        "Slash": 0.7,
+        "Blunt": 0.7,
+        "Fall": 0.0,
+        "Radiation": 0.0,
+        "Bite": 0.5,
+        "Stab": 0.7,
+        "Explosion": 0.5,
+        "RadiationExposure": 0.0,
+        "ColdExposure": -0.25,
+        "Decay": 0.0,
+        "ElectricShock": 0.0,
+        "Arrow": 0.5,
+        "AntiVehicle": 1.0,
+        "Collision": 1.0,
+        "Fun_Water": 0.0,
+        "BeeSting": 0.0,
+        "Paintball": 0.0,
+        "Cannon": 1.0
+      }
+    }
   },
   {
     "ItemId": 890463581,
